@@ -8,12 +8,18 @@ Behaviour-driven design is built on top of Domain-driven design.
 
 **Role**: An object that holds the behaviours of a user role and it can be queried for them.
 **Behaviour**: An object that represents a piece of the logic behind a user story in an agile environment. All behaviours have the same interface through which a behaviour can obtain inputs and deliver outputs. A behaviour can be self-executed or executed by a controller. The behaviour knows which repository it operates on.
+
 **Goal**: An object or a collection that is delivered from a behaviour and can be directly bound to a user interface or sent to a client through a web service.
+
 **Operation**: An enumeration that defines the life cycle of all behaviours. A behaviour selects all or some of the life cycle operations.
+
 **Extension**: A middleware that can be provided to a behaviour to be executed before or after a life cycle operation.
+
 **Dependancy**: A behaviour can use another behaviour. When a behaviour uses one or more other behaviours, it is suspended at its current life cycle operation till receiving the output of the last behaviour in the dependency chain.
+
 **Controller**: An object that executes behaviours and maintains the dependency chain of each behaviour.
 Failure Condition: A condition provided to the controller when the output of a behaviour is being delivered to indicate the failure or the success of the behaviour so the controller can manage the dependency chain.
+
 **Cancel Object**: An object obtained once a controller started executing a behaviour to have the ability to cancel it later.
 
 ##Relation to other patterns
