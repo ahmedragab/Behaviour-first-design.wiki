@@ -7,6 +7,7 @@
 Behaviour-driven design is built on top of Domain-driven design.
 
 **Role**: An object that holds the behaviours of a user role and it can be queried for them.
+
 **Behaviour**: An object that represents a piece of the logic behind a user story in an agile environment. All behaviours have the same interface through which a behaviour can obtain inputs and deliver outputs. A behaviour can be self-executed or executed by a controller. The behaviour knows which repository it operates on.
 
 **Goal**: An object or a collection that is delivered from a behaviour and can be directly bound to a user interface or sent to a client through a web service.
