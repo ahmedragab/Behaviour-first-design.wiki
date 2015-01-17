@@ -19,7 +19,8 @@ Behaviour-driven design is built on top of Domain-driven design.
 **Dependancy**: A behaviour can use another behaviour. When a behaviour uses one or more other behaviours, it is suspended at its current life cycle operation till receiving the output of the last behaviour in the dependency chain.
 
 **Controller**: An object that executes behaviours and maintains the dependency chain of each behaviour.
-Failure Condition: A condition provided to the controller when the output of a behaviour is being delivered to indicate the failure or the success of the behaviour so the controller can manage the dependency chain.
+
+**Failure Condition**: A condition provided to the controller when the output of a behaviour is being delivered to indicate the failure or the success of the behaviour so the controller can manage the dependency chain.
 
 **Cancel Object**: An object obtained once a controller started executing a behaviour to have the ability to cancel it later.
 
