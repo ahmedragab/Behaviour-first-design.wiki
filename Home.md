@@ -1,8 +1,8 @@
-**## Behavior-first design**
+### Behavior-first design
 
-**Behavior-first design** is a software development pattern that simplifies implementing user stories in an agile environment. In software engineering, Behavior-driven development introduced an advancement to test-driven development in which it decouples unit testing from implementation and makes writing unit tests more agile. But although the domain-driven design is breaking the gap between the business domain and the technologies used in the implementation, it lacks a strong link to user stories in an agile environment. This is the problem that behavior-first design came to solve. The purpose of behavior-first design is to translate a user story into an implementation just during reading it. Besides, that testing a business behavior unit is so meaningful to the business space so more agile as aimed by behavior-driven development. The simplicity of implementation using behavior-first design shows up when using a software framework that implements it.
+**Behavior-first** design is a software development pattern that simplifies implementing user stories in an agile environment. In software engineering, Behavior-driven development introduced an advancement to test-driven development in which it decouples unit testing from implementation and makes writing unit tests more agile. But although the domain-driven design is breaking the gap between the business domain and the technologies used in the implementation, it lacks a strong link to user stories in an agile environment. This is the problem that behavior-first design came to solve. The purpose of behavior-first design is to translate a user story into an implementation just during reading it. Besides, that testing a business behavior unit is so meaningful to the business space so more agile as aimed by behavior-driven development. The simplicity of implementation using behavior-first design shows up when using a software framework that implements it.
 
-##Definitions
+## Definitions
 
 Behavior-first design is built on top of Domain-driven design.
 
@@ -24,7 +24,7 @@ Behavior-first design is built on top of Domain-driven design.
 
 **Cancel Object**: An object obtained once a controller started executing a behavior to have the ability to cancel it later.
 
-##Relation to other patterns
+## Relation to other patterns
 
 **Domain-driven design**: Behaviour-first design can be implemented as a layer on top of an implementation of domain-driven design but not dependant on it.
 
