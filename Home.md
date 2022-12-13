@@ -1,6 +1,6 @@
 ![BDD](https://media.licdn.com/dms/image/C5612AQG6jdwnjpLY_A/article-cover_image-shrink_720_1280/0/1520044389363?e=1676505600&v=beta&t=j6vzq_wmIDsk6QoNTxGLnuBwyOFEcl1e5xQSwj07sSc)
 
-**Behavior-first design** is an enterprise software development pattern created by QuaNode team to simplify implementing user stories in an agile environment or organizational and customer behaviors in general. 
+**Behavior-first design** is an enterprise software development pattern to simplify implementing user stories in an agile environment or organizational and customer behaviors in general. 
 
 ### Introduction
 
