@@ -42,4 +42,4 @@ In software engineering, Behavior-driven development - BDD - introduced an advan
 
 **Model View ViewModel**: Behavior-first design inherits the idea of reflecting the view state using a ViewModel like a goal delivered from behavior but the behavior-first design is different in not forcing that the binder belongs to the view layer as in the XAML case which makes the view is not separately testable. In a behavior-first design with MVC, the controller owns the binder and the view is separately testable.
 
-**Flux pattern (ReactJS)**: Behavior-first design and Flux pattern have similarities where actions and stores in Flux-like behaviors in Behavior-first design and dispatchers like the controller but the difference is that behaviors and controller in Behavior-first design are not coupled with a view like Flux.
+**Flux pattern (ReactJS)**: Behavior-first design and Flux pattern have similarities where actions and stores in Flux like behaviors in Behavior-first design and dispatchers like the controller but the difference is that behaviors and controller in Behavior-first design are not coupled with a view like Flux.
