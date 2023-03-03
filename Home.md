@@ -31,7 +31,7 @@ In software engineering, Behavior-driven development - BDD - introduced an advan
 
 **Domain-driven design**: Behavior-first design can be implemented as a layer on top of an implementation of domain-driven design but is not dependent on it.
 
-**Command pattern**: Behavior-first design inherits some ideas from the command pattern but is different in the solid projection of the user stories in an agile environment and tries to simplify the other side of behavior-first development.
+**Command pattern**: Behavior-first design inherits some ideas from the command pattern but is different in the solid projection of the user stories in an agile environment and tries to simplify the other side of behavior-driven development.
 
 **Middleware**: Middleware is a concept that can be implemented on different levels of software. The behavior-first design uses it in a simple way to inject cross-functionality into behaviors.
 
